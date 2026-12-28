@@ -1,0 +1,84 @@
+{
+    "Product_name": "Women Cotton Embroidered Kurta Set",
+    "brand_name": "SVARAA",
+    "images": [
+        "https://assets.ajio.com/medias/sys_master/root1/20260405/CUAa/69d23d305bc52e77e03171c7/-473Wx593H-703204105-pink-MODEL.jpg",
+        "https://assets.ajio.com/medias/sys_master/root1/20260405/CUAa/69d23d305bc52e77e03171c7/-473Wx593H-703204105-pink-MODEL.jpg",
+        "https://assets.ajio.com/medias/sys_master/root1/20260405/6Lrr/69d23d355bc52e77e03171d2/-473Wx593H-703204105-pink-MODEL2.jpg",
+        "https://assets.ajio.com/medias/sys_master/root1/20260405/g4hY/69d23d375bc52e77e03171d9/-473Wx593H-703204105-pink-MODEL3.jpg"
+    ],
+    "price": 702,
+    "discount_percentage": "74% off",
+    "disount_price": 74,
+    "color": [
+        "Pink",
+        "Orange",
+        "White",
+        "Maroon"
+    ],
+    "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL",
+        "3XL",
+        "4XL",
+        "5XL"
+    ],
+    "disount_codes": [
+        {
+            "code": "NEW30",
+            "description": "Get Flat 30% off upto 500 <a href=\"/s/new30-166553\">View All Products></a>",
+            "maxSavingPrice": 539.8
+        },
+        {
+            "code": "FLARE26",
+            "description": "Up to 400 off on the cart value of 2000 <a href=\"/s/flare26-187210\">View All Products></a>",
+            "maxSavingPrice": 561.6
+        },
+        {
+            "code": "AJIOMANIAFLASH",
+            "description": "Get Extra 400 off  On cart value of 2890 & Above.<a href=\"/s/ajiomaniaflash-206871\">View Products></a>",
+            "maxSavingPrice": 604.84
+        },
+        {
+            "code": "FLASHSALE",
+            "description": "Get Extra 400 off  On cart value of 3190 & Above.<a href=\"/s/flshsale-5021-70061\">View Products></a>",
+            "maxSavingPrice": 613.97
+        },
+        {
+            "code": "NEW10",
+            "description": "Get Flat 10% off upto 500 <a href=\"/s/new10-193318\">View All Products></a>",
+            "maxSavingPrice": 631.8
+        },
+        {
+            "code": "AJIOMANIAA5",
+            "description": "Get Extra 5% off upto 750 On cart value of 1190. <a href=\"/s/ajiomaniaa5-206682\">View All Products></a>",
+            "maxSavingPrice": 674.75
+        },
+        {
+            "code": "WISH",
+            "description": "Get 15% off on cart value of 1999 and above <a href=\"/s/wish-207664\">View All Products></a>",
+            "maxSavingPrice": 674.75
+        },
+        {
+            "code": "FREEDEL",
+            "description": "Free Shipping on 799 and above. Just for you. <a href=\"/s/freedel-1592986895\">View All Products></a>",
+            "maxSavingPrice": 701.12
+        }
+    ],
+    "product_details": {
+        "Size Tip": "We recommend you buy a size larger",
+        "Mood": "Casual",
+        "Bottomwear Fabric": "COTTON",
+        "Length": "Knee length",
+        "Package Contains": "1 kurta, 1 bottom",
+        "Set Type": "Kurta & Bottomwear",
+        "Wash Care": "Hand wash",
+        "Fabric Detail": "Cotton"
+    },
+    "return_policy": "Easy 10 days return and exchange. Return Policies may vary based on products and promotions. For full details on our Returns Policies, please ",
+    "our_promise": "We assure the authenticity and quality of our products"
+}
