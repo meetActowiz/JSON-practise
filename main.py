@@ -53,7 +53,7 @@ for i in range(len(product_details_key)):
 for i in a.get("baseOptions"):
     return_policy = i.get("selected").get("returnContent")
 
-our_promise = a.get("ourPromise")
+our_promise = a.get("our_promise")
 
 result = {
     "Product_name":name,
