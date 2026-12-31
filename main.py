@@ -1,8 +1,4 @@
 import json
-from idlelib.iomenu import encoding
-
-from Tools.scripts.objgraph import printundef
-from pyexpat import features
 
 with open("product.json",'r', encoding="utf-8") as f:
     data = json.load(f)
